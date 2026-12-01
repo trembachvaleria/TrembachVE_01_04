@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">TrembachVE_01_04</string>
+    <string name="reg">Регистрация</string>
+    <string name="vvod">Введите ваш логин и пароль</string>
+    <string name="login">Логин</string>
+    <string name="vlog">Введите логин</string>
+    <string name="vpass">Введите пароль</string>
+    <string name="password">Пароль</string>
+    <string name="voiti">ВОЙТИ</string>
+    <string name="naglavn">На главное меню</string>
+    <string name="credcal">Кредитный калькулятор</string>
+    <string name="scolc">Сколько вам нужно</string>
+    <string name="sroc">введите срок кредита</string>
+    <string name="rassch">РАССЧИТАТЬ</string>
+    <string name="plata">ежемесячный платёж</string>
+    <string name="ot_30">от 30000</string>
+    <string name="do_100">до 100000</string>
+    <string name="symm">Сумма кредита</string>
+    <string name="sr">срок кредита</string>
+
+</resources>
